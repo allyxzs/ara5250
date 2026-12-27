@@ -1,7 +1,0 @@
-name: ara5250
-version: 1.0.0
-description: ARA 5250 Planner Home Solar Energy circular agent (Crystal core, trilingual, local-first)
-authors:
-  - Allyson
-crystal: '>= 1.10.0'
-license: MIT
